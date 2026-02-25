@@ -70,7 +70,6 @@ TRUSTY_BUILTIN_USER_TASKS := \
 	trusty/user/app/sample/hwcryptohal/server/app \
 	trusty/user/app/storage \
 	trusty/user/base/app/apploader \
-	trusty/user/base/app/device_tree \
 	trusty/user/base/app/metrics \
 	trusty/user/base/app/system_state_server_static \
 
